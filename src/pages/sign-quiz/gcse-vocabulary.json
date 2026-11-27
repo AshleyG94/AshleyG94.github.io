@@ -4,7 +4,7 @@
   "note": "Each entry is one dictionary sense (gloss) of a word; words with multiple senses on signbsl.com produce multiple entries sharing the same slug/label but distinct id/gloss/videos.",
   "sections": [
     {
-      "title": "Verbs",
+      "title": "Verbs 1",
       "words": [
         {
           "id": "accept",
@@ -712,7 +712,12 @@
             "https://media.signbsl.com/videos/bsl/signstation/grow%20up.mp4",
             "https://media.signbsl.com/videos/bsl/signstation/grow-up.mp4"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "title": "Verbs 2",
+      "words": [
         {
           "id": "happen",
           "slug": "happen",
@@ -1446,7 +1451,12 @@
             "https://media.signbsl.com/videos/bsl/signstation/seek.mp4",
             "https://media.signbsl.com/videos/bsl/signon/mp4/shw09.mp4"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "title": "Verbs 3",
+      "words": [
         {
           "id": "see-1",
           "slug": "see",
@@ -2507,12 +2517,7 @@
           "videos": [
             "https://media.signbsl.com/videos/bsl/hairandbeauty/mp4/Hairdryer.mp4"
           ]
-        }
-      ]
-    },
-    {
-      "title": "Objects 2",
-      "words": [
+        },
         {
           "id": "hand",
           "slug": "hand",
@@ -2675,7 +2680,12 @@
             "https://media.signbsl.com/videos/bsl/corpusngt/mp4/vlc-record-2015-04-10-11h45m34s-BSL_CN_lex_b.mpg-.mp4",
             "https://media.signbsl.com/videos/bsl/gpnhs/mp4/mobile.mp4"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "title": "Objects 2",
+      "words": [
         {
           "id": "mobile-telephone",
           "slug": "mobile-telephone",
@@ -2821,12 +2831,7 @@
             "https://media.signbsl.com/videos/bsl/youtube/mp4/V6_pg43owMI.mp4",
             "https://media.signbsl.com/videos/bsl/gpnhs/mp4/train_station.mp4"
           ]
-        }
-      ]
-    },
-    {
-      "title": "Objects 3",
-      "words": [
+        },
         {
           "id": "river",
           "slug": "river",
