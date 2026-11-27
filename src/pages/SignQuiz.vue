@@ -1,6 +1,7 @@
 <template>
   <main class="page">
     <div v-if="gameState === 'menu'">
+      <p>Select some categories to begin!</p> 
       <CategorySelectors
       :sections="sections"
       v-model:selected="selectedSections"> 

@@ -100,16 +100,6 @@
           ]
         },
         {
-          "id": "break-2",
-          "slug": "break",
-          "label": "break",
-          "gloss": "a pause from doing something (as work)",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/GRQekYEhZJ8.mp4",
-            "https://media.signbsl.com/videos/bsl/gpnhs/mp4/break.mp4"
-          ]
-        },
-        {
           "id": "break-3",
           "slug": "break",
           "label": "break",
@@ -195,15 +185,6 @@
           ]
         },
         {
-          "id": "buy-3",
-          "slug": "buy",
-          "label": "buy",
-          "gloss": "an advantageous purchase",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/bargain.mp4"
-          ]
-        },
-        {
           "id": "change-1",
           "slug": "change",
           "label": "change",
@@ -225,15 +206,6 @@
           "gloss": "change clothes; put on different clothes",
           "videos": [
             "https://media.signbsl.com/videos/bsl/nf/mp4/Change%20(clothes).mp4"
-          ]
-        },
-        {
-          "id": "change-3",
-          "slug": "change",
-          "label": "change",
-          "gloss": "the balance of money received when the amount you tender is greater than the amount due",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/nf/mp4/Change%20(Money).mp4"
           ]
         },
         {
@@ -330,16 +302,6 @@
           ]
         },
         {
-          "id": "drive-2",
-          "slug": "drive",
-          "label": "drive",
-          "gloss": "a road leading up to a private house",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/gpnhs/mp4/driveway.mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996263189.mp4"
-          ]
-        },
-        {
           "id": "drive-3",
           "slug": "drive",
           "label": "drive",
@@ -356,15 +318,6 @@
           "gloss": "cause to move rapidly by striking or throwing with force",
           "videos": [
             "https://media.signbsl.com/videos/bsl/youtube/mp4/850qzQLFTfg.mp4"
-          ]
-        },
-        {
-          "id": "drive-5",
-          "slug": "drive",
-          "label": "drive",
-          "gloss": "(sports) a hard straight return (as in tennis or squash)",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/26OYXdlVvZU.mp4"
           ]
         },
         {
@@ -411,15 +364,6 @@
             "https://media.signbsl.com/videos/bsl/signstation/come-in.mp4",
             "https://media.signbsl.com/videos/bsl/signstation/go-in.mp4",
             "https://media.signbsl.com/videos/ict/mp4/772_enter.mp4"
-          ]
-        },
-        {
-          "id": "enter-2",
-          "slug": "enter",
-          "label": "enter",
-          "gloss": "a key on a computer keyboard which is used to perform various functions, such as executing a command or selecting options on a menu",
-          "videos": [
-            "https://media.signbsl.com/videos/ict/mp4/407_enter.mp4"
           ]
         },
         {
@@ -541,20 +485,6 @@
           ]
         },
         {
-          "id": "finish-2",
-          "slug": "finish",
-          "label": "finish",
-          "gloss": "a decorative texture or appearance of a surface (or the substance that gives it that appearance)",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/art_finish_4295.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/art_finish_4296.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/art_finish_4297.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/eng_finish_8617.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/eng_finish_8618.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/eng_finish_8619.mp4"
-          ]
-        },
-        {
           "id": "finish-3",
           "slug": "finish",
           "label": "finish",
@@ -579,27 +509,6 @@
             "https://media.signbsl.com/videos/bsl/youtube/mp4/8qRb5Cq0O2I.mp4",
             "https://media.signbsl.com/videos/bsl/youtube/mp4/2BYTuDXTTcQ.mp4",
             "https://media.signbsl.com/videos/bsl/youtube/mp4/2RQlgUOwu64.mp4"
-          ]
-        },
-        {
-          "id": "fish-2",
-          "slug": "fish",
-          "label": "fish",
-          "gloss": "the flesh of fish used as food",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/fish-2.mp4",
-            "https://media.signbsl.com/videos/bsl/signmonkey/mp4/fish3.mp4",
-            "https://media.signbsl.com/videos/bsl/corpusngt/mp4/vlc-record-2015-04-08-15h02m00s-BSL_CN_lex_b.mpg-.mp4",
-            "https://media.signbsl.com/videos/bsl/nf/mp4/Fish.mp4"
-          ]
-        },
-        {
-          "id": "fish-3",
-          "slug": "fish",
-          "label": "fish",
-          "gloss": "the twelfth sign of the zodiac; the sun is in this sign from about February 19 to March 20",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/deafsigns/mp4/06ee41ad55af2d6bca167edca9030e10.mp4"
           ]
         },
         {
@@ -902,16 +811,6 @@
           ]
         },
         {
-          "id": "help-2",
-          "slug": "help",
-          "label": "help",
-          "gloss": "a person who contributes to the fulfillment of a need or furtherance of an effort or purpose",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/supporter.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/assistant.mp4"
-          ]
-        },
-        {
           "id": "hold-1",
           "slug": "hold",
           "label": "hold",
@@ -949,24 +848,6 @@
           "gloss": "the act of grasping",
           "videos": [
             "https://media.signbsl.com/videos/bsl/signstation/clutch.mp4"
-          ]
-        },
-        {
-          "id": "hold-4",
-          "slug": "hold",
-          "label": "hold",
-          "gloss": "a state of being confined (usually for a short time)",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996302620.mp4"
-          ]
-        },
-        {
-          "id": "hold-5",
-          "slug": "hold",
-          "label": "hold",
-          "gloss": "the appendage to an object that is designed to be held in order to use or move it",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/TOIBh6oDqZc.mp4"
           ]
         },
         {
@@ -1164,39 +1045,12 @@
           ]
         },
         {
-          "id": "live-2",
-          "slug": "live",
-          "label": "live",
-          "gloss": "actually being performed at the time of hearing or viewing",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/Y56ruCNrh_0.mp4"
-          ]
-        },
-        {
-          "id": "live-3",
-          "slug": "live",
-          "label": "live",
-          "gloss": "showing characteristics of life; exerting force or containing energy",
-          "videos": [
-            "https://media.signbsl.com/videos/ssc/live.mp4"
-          ]
-        },
-        {
           "id": "live-4",
           "slug": "live",
           "label": "live",
           "gloss": "continue to live; endure or last",
           "videos": [
             "https://media.signbsl.com/videos/wolver/mp4/sci_surviv_6298.mp4"
-          ]
-        },
-        {
-          "id": "live-5",
-          "slug": "live",
-          "label": "live",
-          "gloss": "charged or energized with electricity",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/sci_live__7000.mp4"
           ]
         },
         {
@@ -1220,17 +1074,6 @@
             "https://media.signbsl.com/videos/bsl/signstation/expect.mp4",
             "https://media.signbsl.com/videos/bsl/signon/mp4/msw31.mp4",
             "https://media.signbsl.com/videos/bsl/nf/mp4/Expect.mp4"
-          ]
-        },
-        {
-          "id": "look-3",
-          "slug": "look",
-          "label": "look",
-          "gloss": "the expression on a person's face",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/face.mp4",
-            "https://media.signbsl.com/videos/bsl/signon/mp4/msw33.mp4",
-            "https://media.signbsl.com/videos/bsl/gpnhs/mp4/facial-expression.mp4"
           ]
         },
         {
@@ -1377,20 +1220,6 @@
           ]
         },
         {
-          "id": "mean-1",
-          "slug": "mean",
-          "label": "mean",
-          "gloss": "approximating the statistical norm or average or expected value",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/average.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/sci_mean_6197.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/HE_mean_8123.mp4",
-            "https://media.signbsl.com/videos/ict/mp4/109_average.mp4",
-            "https://media.signbsl.com/videos/ssc/average_cit.mp4",
-            "https://media.signbsl.com/videos/bsl/ssc/mp4/mean.mp4"
-          ]
-        },
-        {
           "id": "mean-2",
           "slug": "mean",
           "label": "mean",
@@ -1398,15 +1227,6 @@
           "videos": [
             "https://media.signbsl.com/videos/bsl/signstation/mean.mp4",
             "https://media.signbsl.com/videos/bsl/signon/mp4/new20.mp4"
-          ]
-        },
-        {
-          "id": "mean-3",
-          "slug": "mean",
-          "label": "mean",
-          "gloss": "characterized by malice",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/mean-2.mp4"
           ]
         },
         {
@@ -1502,15 +1322,6 @@
           ]
         },
         {
-          "id": "pick-2",
-          "slug": "pick",
-          "label": "pick",
-          "gloss": "the best people or things in a group",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/pick.mp4"
-          ]
-        },
-        {
           "id": "play-1",
           "slug": "play",
           "label": "play",
@@ -1521,18 +1332,6 @@
             "https://media.signbsl.com/videos/bsl/corpusngt/mp4/vlc-record-2015-04-16-16h40m17s-BSL_CN_lex_b.mpg-.mp4",
             "https://media.signbsl.com/videos/bsl/gpnhs/mp4/play.mp4",
             "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996314250.mp4"
-          ]
-        },
-        {
-          "id": "play-2",
-          "slug": "play",
-          "label": "play",
-          "gloss": "a dramatic work intended for performance by actors on a stage",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/drama.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/art_drama_4087.mp4",
-            "https://media.signbsl.com/videos/bsl/gpnhs/mp4/drama.mp4",
-            "https://media.signbsl.com/videos/bsl/nf/mp4/Drama%20(in%20BSL)-HD.mp4"
           ]
         },
         {
@@ -1590,15 +1389,6 @@
           "gloss": "cut with a saw",
           "videos": [
             "https://media.signbsl.com/videos/bsl/signstation/saw-2.mp4"
-          ]
-        },
-        {
-          "id": "saw-3",
-          "slug": "saw",
-          "label": "saw",
-          "gloss": "a power tool for cutting wood",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/saw-3.mp4"
           ]
         },
         {
@@ -1746,15 +1536,6 @@
           ]
         },
         {
-          "id": "show-3",
-          "slug": "show",
-          "label": "show",
-          "gloss": "a public exhibition of entertainment",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/show-2.mp4"
-          ]
-        },
-        {
           "id": "sign-1",
           "slug": "sign",
           "label": "sign",
@@ -1765,26 +1546,6 @@
             "https://media.signbsl.com/videos/bsl/signon/mp4/spw23.mp4",
             "https://media.signbsl.com/videos/bsl/corpusngt/mp4/vlc-record-2015-04-21-17h59m46s-BSL_CN_lex_b.mpg-.mp4",
             "https://media.signbsl.com/videos/bsl/gpnhs/mp4/sign.mp4"
-          ]
-        },
-        {
-          "id": "sign-2",
-          "slug": "sign",
-          "label": "sign",
-          "gloss": "a public display of a (usually written) message",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/sign-2.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/3636_Sign.mp4"
-          ]
-        },
-        {
-          "id": "sign-3",
-          "slug": "sign",
-          "label": "sign",
-          "gloss": "any communication that encodes a message",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/eng_signal_8271.mp4",
-            "https://media.signbsl.com/videos/ict/mp4/915_signal.mp4"
           ]
         },
         {
@@ -1893,16 +1654,6 @@
             "https://media.signbsl.com/videos/bsl/youtube/mp4/lyYFmJgUBrc.mp4",
             "https://media.signbsl.com/videos/bsl/signmonkey/mp4/start.mp4",
             "https://media.signbsl.com/videos/bsl/gpnhs/mp4/start.mp4"
-          ]
-        },
-        {
-          "id": "start-2",
-          "slug": "start",
-          "label": "start",
-          "gloss": "the time at which something is supposed to begin",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/start-2.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/start-3.mp4"
           ]
         },
         {
@@ -2030,17 +1781,6 @@
             "https://media.signbsl.com/videos/bsl/corpusngt/mp4/vlc-record-2015-04-21-18h23m05s-BSL_CN_lex_b.mpg-.mp4",
             "https://media.signbsl.com/videos/bsl/corpusngt/mp4/vlc-record-2015-04-24-20h28m32s-BSL_CN_lex_b.mpg-.mp4",
             "https://media.signbsl.com/videos/bsl/nf/mp4/Talk.mp4"
-          ]
-        },
-        {
-          "id": "talk-2",
-          "slug": "talk",
-          "label": "talk",
-          "gloss": "a speech that is open to the public",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/lecture.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/4026_Lecture.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/HE_lectur_8116.mp4"
           ]
         },
         {
@@ -2350,25 +2090,6 @@
           ]
         },
         {
-          "id": "watch-2",
-          "slug": "watch",
-          "label": "watch",
-          "gloss": "a small portable timepiece",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/watch.mp4",
-            "https://media.signbsl.com/videos/bsl/gpnhs/mp4/watch.mp4"
-          ]
-        },
-        {
-          "id": "watch-3",
-          "slug": "watch",
-          "label": "watch",
-          "gloss": "a watch that is worn strapped to the wrist",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/watch-wrist.mp4"
-          ]
-        },
-        {
           "id": "wonder",
           "slug": "wonder",
           "label": "wonder",
@@ -2419,15 +2140,6 @@
           ]
         },
         {
-          "id": "work-5",
-          "slug": "work",
-          "label": "work",
-          "gloss": "a place where work is done",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996225356.mp4"
-          ]
-        },
-        {
           "id": "work-6",
           "slug": "work",
           "label": "work",
@@ -2460,7 +2172,7 @@
       ]
     },
     {
-      "title": "Objects",
+      "title": "Objects 1",
       "words": [
         {
           "id": "airplane",
@@ -2504,15 +2216,6 @@
           ]
         },
         {
-          "id": "ball-2",
-          "slug": "ball",
-          "label": "ball",
-          "gloss": "a ball game played with a bat and ball between two teams of 9 players; teams take turns at bat trying to score run",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/baseball.mp4"
-          ]
-        },
-        {
           "id": "bed-1",
           "slug": "bed",
           "label": "bed",
@@ -2525,15 +2228,6 @@
             "https://media.signbsl.com/videos/bsl/signmonkey/mp4/bed.mp4",
             "https://media.signbsl.com/videos/bsl/ExeterDeafAcademyVoiceOff/mp4/Ogrz_AjG6WY.mp4",
             "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996137495.mp4"
-          ]
-        },
-        {
-          "id": "bed-2",
-          "slug": "bed",
-          "label": "bed",
-          "gloss": "go to bed in order to sleep",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996136086.mp4"
           ]
         },
         {
@@ -2610,15 +2304,6 @@
             "https://media.signbsl.com/videos/wolver/mp4/3612_Script.mp4",
             "https://media.signbsl.com/videos/ict/mp4/1094_script.mp4",
             "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996314505.mp4"
-          ]
-        },
-        {
-          "id": "book-3",
-          "slug": "book",
-          "label": "book",
-          "gloss": "arrange for and reserve (something for someone else) in advance",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signon/mp4/trw37.mp4"
           ]
         },
         {
@@ -2767,18 +2452,6 @@
           ]
         },
         {
-          "id": "flat-2",
-          "slug": "flat",
-          "label": "flat",
-          "gloss": "having a horizontal surface in which no part is higher or lower than another",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/level.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/art_flat_4298.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/eng_level__8372.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/eng_flat_8620.mp4"
-          ]
-        },
-        {
           "id": "fork-1",
           "slug": "fork",
           "label": "fork",
@@ -2814,15 +2487,6 @@
           ]
         },
         {
-          "id": "group-2",
-          "slug": "group",
-          "label": "group",
-          "gloss": "(chemistry) two or more atoms bound together as a single unit and forming part of a molecule",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/sci_chemic_6386.mp4"
-          ]
-        },
-        {
           "id": "hair",
           "slug": "hair",
           "label": "hair",
@@ -2843,7 +2507,12 @@
           "videos": [
             "https://media.signbsl.com/videos/bsl/hairandbeauty/mp4/Hairdryer.mp4"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "title": "Objects 2",
+      "words": [
         {
           "id": "hand",
           "slug": "hand",
@@ -2888,15 +2557,6 @@
             "https://media.signbsl.com/videos/bsl/signstation/theatre.mp4",
             "https://media.signbsl.com/videos/bsl/signmonkey/mp4/theatre.mp4",
             "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996314911.mp4"
-          ]
-        },
-        {
-          "id": "house-3",
-          "slug": "house",
-          "label": "house",
-          "gloss": "a social unit living together",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996250468.mp4"
           ]
         },
         {
@@ -2958,48 +2618,12 @@
           ]
         },
         {
-          "id": "lift-2",
-          "slug": "lift",
-          "label": "lift",
-          "gloss": "the event of something being raised upward",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/sci_elevat_6661.mp4"
-          ]
-        },
-        {
-          "id": "lift-3",
-          "slug": "lift",
-          "label": "lift",
-          "gloss": "raise from a lower to a higher position",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/raise.mp4"
-          ]
-        },
-        {
-          "id": "lift-4",
-          "slug": "lift",
-          "label": "lift",
-          "gloss": "move upward",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/lift-2.mp4"
-          ]
-        },
-        {
           "id": "lift-5",
           "slug": "lift",
           "label": "lift",
           "gloss": "a powered conveyance that carries skiers up a hill",
           "videos": [
             "https://media.signbsl.com/videos/bsl/youtube/mp4/X3PrgzF-STo.mp4"
-          ]
-        },
-        {
-          "id": "lift-6",
-          "slug": "lift",
-          "label": "lift",
-          "gloss": "raise or haul up with or as if with mechanical help",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/eng_lift_8905.mp4"
           ]
         },
         {
@@ -3160,15 +2784,6 @@
           ]
         },
         {
-          "id": "plate-2",
-          "slug": "plate",
-          "label": "plate",
-          "gloss": "any flat platelike body structure or part",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/art_plate_4244.mp4"
-          ]
-        },
-        {
           "id": "plate-3",
           "slug": "plate",
           "label": "plate",
@@ -3206,7 +2821,12 @@
             "https://media.signbsl.com/videos/bsl/youtube/mp4/V6_pg43owMI.mp4",
             "https://media.signbsl.com/videos/bsl/gpnhs/mp4/train_station.mp4"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "title": "Objects 3",
+      "words": [
         {
           "id": "river",
           "slug": "river",
@@ -3253,16 +2873,6 @@
           "videos": [
             "https://media.signbsl.com/videos/bsl/signstation/sheet.mp4",
             "https://media.signbsl.com/videos/bsl/youtube/mp4/G-6LQr_CZK8.mp4"
-          ]
-        },
-        {
-          "id": "sheet-2",
-          "slug": "sheet",
-          "label": "sheet",
-          "gloss": "(mathematics) an unbounded two-dimensional shape",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/art_plane_4344.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/eng_plane_8705.mp4"
           ]
         },
         {
@@ -3355,15 +2965,6 @@
           ]
         },
         {
-          "id": "sun-3",
-          "slug": "sun",
-          "label": "sun",
-          "gloss": "expose one's body to the sun",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996144366.mp4"
-          ]
-        },
-        {
           "id": "taxi",
           "slug": "taxi",
           "label": "taxi",
@@ -3439,17 +3040,6 @@
             "https://media.signbsl.com/videos/bsl/gpnhs/mp4/train.mp4",
             "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996264733.mp4",
             "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996269656.mp4"
-          ]
-        },
-        {
-          "id": "train-2",
-          "slug": "train",
-          "label": "train",
-          "gloss": "train by instruction and practice; especially to teach self-control",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/condition.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/train.mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996205158.mp4"
           ]
         },
         {
@@ -3536,24 +3126,6 @@
           "videos": [
             "https://media.signbsl.com/videos/bsl/signstation/way.mp4",
             "https://media.signbsl.com/videos/bsl/nf/mp4/Way.mp4"
-          ]
-        },
-        {
-          "id": "way-2",
-          "slug": "way",
-          "label": "way",
-          "gloss": "how something is done or how it happens",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/ssc/mp4/mode.mp4"
-          ]
-        },
-        {
-          "id": "way-3",
-          "slug": "way",
-          "label": "way",
-          "gloss": "how a result is obtained or an end is achieved",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/uploads/mp4/means.mp4"
           ]
         },
         {
@@ -3877,18 +3449,6 @@
             "https://media.signbsl.com/videos/bsl/nf/mp4/1.mp4",
             "https://media.signbsl.com/videos/bsl/youtube/mp4/FXp2JnaNHXM.mp4",
             "https://media.signbsl.com/videos/bsl/youtube/mp4/Eo5LWrnzza8.mp4"
-          ]
-        },
-        {
-          "id": "second-1",
-          "slug": "second",
-          "label": "second",
-          "gloss": "1/60 of a minute; the basic unit of time adopted under the Systeme International d'Unites",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/s-e-c.mp4",
-            "https://media.signbsl.com/videos/bsl/winkball/mp4/187689f5-e840-4c5b-85bc-2d2e900ed54c.mp4",
-            "https://media.signbsl.com/videos/bsl/gpnhs/mp4/second.mp4",
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/jAbpmSCsJOI.mp4"
           ]
         },
         {
@@ -4410,16 +3970,6 @@
           ]
         },
         {
-          "id": "first-2",
-          "slug": "first",
-          "label": "first",
-          "gloss": "the time at which something is supposed to begin",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/start-2.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/start-3.mp4"
-          ]
-        },
-        {
           "id": "first-3",
           "slug": "first",
           "label": "first",
@@ -4595,15 +4145,6 @@
             "https://media.signbsl.com/videos/bsl/signstation/last-2.mp4",
             "https://media.signbsl.com/videos/bsl/signmonkey/mp4/last.mp4",
             "https://media.signbsl.com/videos/bsl/signmonkey/mp4/last2.mp4"
-          ]
-        },
-        {
-          "id": "last-2",
-          "slug": "last",
-          "label": "last",
-          "gloss": "continue to live; endure or last",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/sci_surviv_6298.mp4"
           ]
         },
         {
@@ -4831,27 +4372,6 @@
           ]
         },
         {
-          "id": "ready-2",
-          "slug": "ready",
-          "label": "ready",
-          "gloss": "prepare for eating by applying heat",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/cook.mp4",
-            "https://media.signbsl.com/videos/bsl/gpnhs/mp4/cook.mp4",
-            "https://media.signbsl.com/videos/bsl/nf/mp4/Cook%20(in%20BSL)-HD.mp4"
-          ]
-        },
-        {
-          "id": "ready-3",
-          "slug": "ready",
-          "label": "ready",
-          "gloss": "make ready or suitable or equip in advance for a particular purpose or for some use, event, etc",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/prepare.mp4",
-            "https://media.signbsl.com/videos/bsl/signmonkey/mp4/prepare.mp4"
-          ]
-        },
-        {
           "id": "real-1",
           "slug": "real",
           "label": "real",
@@ -4860,16 +4380,6 @@
             "https://media.signbsl.com/videos/bsl/signstation/real.mp4",
             "https://media.signbsl.com/videos/bsl/signon/mp4/trw72.mp4",
             "https://media.signbsl.com/videos/bsl/ssc/mp4/real.mp4"
-          ]
-        },
-        {
-          "id": "real-2",
-          "slug": "real",
-          "label": "real",
-          "gloss": "any rational or irrational number",
-          "videos": [
-            "https://media.signbsl.com/videos/ict/mp4/126_realnumbers.mp4",
-            "https://media.signbsl.com/videos/ssc/real_number_cit_3.mp4"
           ]
         },
         {
@@ -4911,15 +4421,6 @@
           "gloss": "in the right manner",
           "videos": [
             "https://media.signbsl.com/videos/bsl/signon/mp4/new13.mp4"
-          ]
-        },
-        {
-          "id": "right-3",
-          "slug": "right",
-          "label": "right",
-          "gloss": "those who support political or social or economic conservatism; those who believe that things are better left unchanged",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996244727.mp4"
           ]
         },
         {
@@ -4999,15 +4500,6 @@
           ]
         },
         {
-          "id": "still-3",
-          "slug": "still",
-          "label": "still",
-          "gloss": "cause to be quiet or not talk",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/silence.mp4"
-          ]
-        },
-        {
           "id": "strict",
           "slug": "strict",
           "label": "strict",
@@ -5054,15 +4546,6 @@
             "https://media.signbsl.com/videos/bsl/signstation/top.mp4",
             "https://media.signbsl.com/videos/bsl/youtube/mp4/M16Zt4qThY8.mp4",
             "https://media.signbsl.com/videos/bsl/gpnhs/mp4/top.mp4"
-          ]
-        },
-        {
-          "id": "top-2",
-          "slug": "top",
-          "label": "top",
-          "gloss": "the top point of a mountain or hill",
-          "videos": [
-            "https://media.signbsl.com/videos/ssc/geography/summit.mp4"
           ]
         },
         {
@@ -5592,26 +5075,6 @@
           ]
         },
         {
-          "id": "area-2",
-          "slug": "area",
-          "label": "area",
-          "gloss": "a particular environment or walk of life",
-          "videos": [
-            "https://media.signbsl.com/videos/ict/mp4/653_domain.mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996223173.mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996143681.mp4"
-          ]
-        },
-        {
-          "id": "area-3",
-          "slug": "area",
-          "label": "area",
-          "gloss": "the extent of a 2-dimensional surface enclosed within a boundary",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/sci_area__6889.mp4"
-          ]
-        },
-        {
           "id": "bank-1",
           "slug": "bank",
           "label": "bank",
@@ -5619,16 +5082,6 @@
           "videos": [
             "https://media.signbsl.com/videos/bsl/signstation/bank.mp4",
             "https://media.signbsl.com/videos/bsl/gpnhs/mp4/bank.mp4"
-          ]
-        },
-        {
-          "id": "bank-2",
-          "slug": "bank",
-          "label": "bank",
-          "gloss": "have confidence or faith in",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/trust.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/rely.mp4"
           ]
         },
         {
@@ -5649,34 +5102,6 @@
             "https://media.signbsl.com/videos/bsl/signmonkey/mp4/night%20club%202.mp4",
             "https://media.signbsl.com/videos/bsl/signmonkey/mp4/night%20club.mp4",
             "https://media.signbsl.com/videos/bsl/signon/mp4/daw12.mp4"
-          ]
-        },
-        {
-          "id": "club-2",
-          "slug": "club",
-          "label": "club",
-          "gloss": "golf equipment used by a golfer to hit a golf ball",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/W1-80IfA4CI.mp4",
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/83p0tdbSI0U.mp4"
-          ]
-        },
-        {
-          "id": "club-3",
-          "slug": "club",
-          "label": "club",
-          "gloss": "unite with a common purpose",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/club.mp4"
-          ]
-        },
-        {
-          "id": "club-4",
-          "slug": "club",
-          "label": "club",
-          "gloss": "stout stick that is larger at one end",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signon/mp4/otw41.mp4"
           ]
         },
         {
@@ -5738,15 +5163,6 @@
             "https://media.signbsl.com/videos/wolver/mp4/eng_dwelli_8346.mp4",
             "https://media.signbsl.com/videos/wolver/mp4/eng_dwelli_8347.mp4",
             "https://media.signbsl.com/videos/wolver/mp4/eng_dwelli_8348.mp4"
-          ]
-        },
-        {
-          "id": "home-3",
-          "slug": "home",
-          "label": "home",
-          "gloss": "a social unit living together",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996250468.mp4"
           ]
         },
         {
@@ -5820,17 +5236,6 @@
           ]
         },
         {
-          "id": "world-2",
-          "slug": "world",
-          "label": "world",
-          "gloss": "involving the entire earth; not limited or provincial in scope",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/3166_Global.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/sci_global_6699.mp4",
-            "https://media.signbsl.com/videos/bsl/signon/mp4/shw16.mp4"
-          ]
-        },
-        {
           "id": "world-3",
           "slug": "world",
           "label": "world",
@@ -5838,15 +5243,6 @@
           "videos": [
             "https://media.signbsl.com/videos/wolver/mp4/sci_univer_6862.mp4",
             "https://media.signbsl.com/videos/ssc/universe.mp4"
-          ]
-        },
-        {
-          "id": "world-4",
-          "slug": "world",
-          "label": "world",
-          "gloss": "all of the inhabitants of the earth",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/sci_humank_6714.mp4"
           ]
         }
       ]
@@ -5863,24 +5259,6 @@
             "https://media.signbsl.com/videos/bsl/deafway/mp4/Bat.mp4",
             "https://media.signbsl.com/videos/bsl/signmonkey/mp4/bat.mp4",
             "https://media.signbsl.com/videos/bsl/uploads/mp4/bat.mp4"
-          ]
-        },
-        {
-          "id": "bat-2",
-          "slug": "bat",
-          "label": "bat",
-          "gloss": "strike with, or as if with a baseball bat",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/bat.mp4"
-          ]
-        },
-        {
-          "id": "bat-3",
-          "slug": "bat",
-          "label": "bat",
-          "gloss": "a bat used in playing cricket",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/ZTXRZnHhfQk.mp4"
           ]
         },
         {
@@ -5928,15 +5306,6 @@
           ]
         },
         {
-          "id": "cat-2",
-          "slug": "cat",
-          "label": "cat",
-          "gloss": "a method of examining body organs by scanning them with X rays and using a computer to construct a series of cross-sectional scans along a single axis",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/FuLou4_wS7Y.mp4"
-          ]
-        },
-        {
           "id": "chicken-1",
           "slug": "chicken",
           "label": "chicken",
@@ -5946,15 +5315,6 @@
             "https://media.signbsl.com/videos/bsl/deafway/mp4/Chicken.mp4",
             "https://media.signbsl.com/videos/bsl/nf/mp4/Chicken.mp4",
             "https://media.signbsl.com/videos/bsl/youtube/mp4/0kvA3k5snkk.mp4"
-          ]
-        },
-        {
-          "id": "chicken-2",
-          "slug": "chicken",
-          "label": "chicken",
-          "gloss": "a person who lacks confidence, is irresolute and wishy-washy",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/wimp.mp4"
           ]
         },
         {
@@ -6021,15 +5381,6 @@
           ]
         },
         {
-          "id": "duck-2",
-          "slug": "duck",
-          "label": "duck",
-          "gloss": "to move (the head or body) quickly downwards or away",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/duck-2.mp4"
-          ]
-        },
-        {
           "id": "elephant",
           "slug": "elephant",
           "label": "elephant",
@@ -6086,15 +5437,6 @@
           ]
         },
         {
-          "id": "goat-2",
-          "slug": "goat",
-          "label": "goat",
-          "gloss": "the tenth sign of the zodiac; the sun is in this sign from about December 22 to January 19",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/deafsigns/mp4/c4d4e6c4a53799b3b0a3914fcada94fd.mp4"
-          ]
-        },
-        {
           "id": "horse",
           "slug": "horse",
           "label": "horse",
@@ -6138,15 +5480,6 @@
           ]
         },
         {
-          "id": "lion-2",
-          "slug": "lion",
-          "label": "lion",
-          "gloss": "the fifth sign of the zodiac; the sun is in this sign from about July 23 to August 22",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/deafsigns/mp4/399f9ececdd6cb40d5d43943d2f4238a.mp4"
-          ]
-        },
-        {
           "id": "mouse-1",
           "slug": "mouse",
           "label": "mouse",
@@ -6157,15 +5490,6 @@
             "https://media.signbsl.com/videos/bsl/corpusngt/mp4/vlc-record-2015-04-16-16h28m57s-BSL_CN_lex_b.mpg-.mp4",
             "https://media.signbsl.com/videos/bsl/gpnhs/mp4/mouse.mp4",
             "https://media.signbsl.com/videos/bsl/nf/mp4/Mouse.mp4"
-          ]
-        },
-        {
-          "id": "mouse-2",
-          "slug": "mouse",
-          "label": "mouse",
-          "gloss": "a hand-operated electronic device that controls the coordinates of a cursor on your computer screen as you move it around on a pad; on the bottom of the mouse is a ball that rolls on the surface of the pad",
-          "videos": [
-            "https://media.signbsl.com/videos/ict/mp4/370_mouse.mp4"
           ]
         },
         {
@@ -6515,16 +5839,6 @@
             "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996302904.mp4",
             "https://media.signbsl.com/videos/bsl/ssc/mp4/family.mp4",
             "https://media.signbsl.com/videos/bsl/youtube/mp4/WcqX2aGPMP4.mp4"
-          ]
-        },
-        {
-          "id": "family-2",
-          "slug": "family",
-          "label": "family",
-          "gloss": "a collection of things sharing a common attribute",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/category.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/sci_family_6127.mp4"
           ]
         },
         {
@@ -6926,15 +6240,6 @@
           ]
         },
         {
-          "id": "staff-2",
-          "slug": "staff",
-          "label": "staff",
-          "gloss": "(music) the system of five horizontal lines on which the musical notes are written",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/PwNet2sAQm4.mp4"
-          ]
-        },
-        {
           "id": "teacher",
           "slug": "teacher",
           "label": "teacher",
@@ -6974,15 +6279,6 @@
           "gloss": "either of two offspring born at the same time from the same pregnancy",
           "videos": [
             "https://media.signbsl.com/videos/wolver/mp4/sci_twins_6313.mp4"
-          ]
-        },
-        {
-          "id": "twins-2",
-          "slug": "twins",
-          "label": "twins",
-          "gloss": "the third sign of the zodiac; the sun is in this sign from about May 21 to June 20",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/deafsigns/mp4/c6556704270fa7a4ecd19e0260b99c52.mp4"
           ]
         },
         {
@@ -7192,15 +6488,6 @@
           ]
         },
         {
-          "id": "cherry-2",
-          "slug": "cherry",
-          "label": "cherry",
-          "gloss": "any of numerous trees and shrubs producing a small fleshy round fruit with a single hard stone; many also produce a valuable hardwood",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/gpnhs/mp4/cherry-tree.mp4"
-          ]
-        },
-        {
           "id": "chips-1",
           "slug": "chips",
           "label": "chips",
@@ -7212,27 +6499,6 @@
             "https://media.signbsl.com/videos/bsl/nf/mp4/Chips.mp4",
             "https://media.signbsl.com/videos/bsl/nf/mp4/crisps.mp4",
             "https://media.signbsl.com/videos/bsl/ssc/mp4/chip.mp4"
-          ]
-        },
-        {
-          "id": "chips-2",
-          "slug": "chips",
-          "label": "chips",
-          "gloss": "electronic equipment consisting of a small crystal of a silicon semiconductor fabricated to carry out a number of electronic functions in an integrated circuit",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/eng_chip_8223.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/eng_silico_8272.mp4",
-            "https://media.signbsl.com/videos/ict/mp4/319_chip.mp4",
-            "https://media.signbsl.com/videos/ict/mp4/327_silliconchip.mp4"
-          ]
-        },
-        {
-          "id": "chips-3",
-          "slug": "chips",
-          "label": "chips",
-          "gloss": "play a chip shot",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/zrNlW_RENzY.mp4"
           ]
         },
         {
@@ -7274,25 +6540,6 @@
           ]
         },
         {
-          "id": "cream-1",
-          "slug": "cream",
-          "label": "cream",
-          "gloss": "put on cream, as on one's face or body",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/cream.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/101-06-1144.mp4"
-          ]
-        },
-        {
-          "id": "cream-2",
-          "slug": "cream",
-          "label": "cream",
-          "gloss": "the best people or things in a group",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/pick.mp4"
-          ]
-        },
-        {
           "id": "cream-3",
           "slug": "cream",
           "label": "cream",
@@ -7313,28 +6560,6 @@
             "https://media.signbsl.com/videos/bsl/nf/mp4/Chips.mp4",
             "https://media.signbsl.com/videos/bsl/nf/mp4/crisps.mp4",
             "https://media.signbsl.com/videos/bsl/ssc/mp4/chip.mp4"
-          ]
-        },
-        {
-          "id": "crisps-2",
-          "slug": "crisps",
-          "label": "crisps",
-          "gloss": "(of something seen or heard) clearly defined",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/sharp.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/101-06-1140.mp4",
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/KRDla78kYHE.mp4",
-            "https://media.signbsl.com/videos/bsl/signmonkey/mp4/crisps.mp4",
-            "https://media.signbsl.com/videos/bsl/gpnhs/mp4/crisps.mp4"
-          ]
-        },
-        {
-          "id": "crisps-3",
-          "slug": "crisps",
-          "label": "crisps",
-          "gloss": "make wrinkles or creases into a smooth surface",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/crease.mp4"
           ]
         },
         {
@@ -7386,15 +6611,6 @@
             "https://media.signbsl.com/videos/bsl/signmonkey/mp4/fish3.mp4",
             "https://media.signbsl.com/videos/bsl/corpusngt/mp4/vlc-record-2015-04-08-15h02m00s-BSL_CN_lex_b.mpg-.mp4",
             "https://media.signbsl.com/videos/bsl/nf/mp4/Fish.mp4"
-          ]
-        },
-        {
-          "id": "fish-3",
-          "slug": "fish",
-          "label": "fish",
-          "gloss": "the twelfth sign of the zodiac; the sun is in this sign from about February 19 to March 20",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/deafsigns/mp4/06ee41ad55af2d6bca167edca9030e10.mp4"
           ]
         },
         {
@@ -7468,15 +6684,6 @@
           ]
         },
         {
-          "id": "meat-2",
-          "slug": "meat",
-          "label": "meat",
-          "gloss": "the choicest or most essential or most vital part of some idea or experience",
-          "videos": [
-            "https://media.signbsl.com/videos/ssc/geography/core.mp4"
-          ]
-        },
-        {
           "id": "milk",
           "slug": "milk",
           "label": "milk",
@@ -7510,15 +6717,6 @@
             "https://media.signbsl.com/videos/bsl/signmonkey/mp4/orange2.mp4",
             "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996142794.mp4",
             "https://media.signbsl.com/videos/bsl/youtube/mp4/6a-kOjNeYTY.mp4"
-          ]
-        },
-        {
-          "id": "orange-2",
-          "slug": "orange",
-          "label": "orange",
-          "gloss": "any of a range of colors between red and yellow",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/nf/mp4/orange.mp4"
           ]
         },
         {
@@ -7650,15 +6848,6 @@
           ]
         },
         {
-          "id": "takeaway-2",
-          "slug": "takeaway",
-          "label": "takeaway",
-          "gloss": "the act of taking the ball or puck away from the team on the offense (as by the interception of a pass)",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/nf/mp4/Takeaway.mp4"
-          ]
-        },
-        {
           "id": "tea",
           "slug": "tea",
           "label": "tea",
@@ -7712,16 +6901,6 @@
             "https://media.signbsl.com/videos/bsl/signmonkey/mp4/can.mp4",
             "https://media.signbsl.com/videos/bsl/corpusngt/mp4/vlc-record-2015-04-08-14h35m26s-BSL_CN_lex_b.mpg-.mp4",
             "https://media.signbsl.com/videos/bsl/nf/mp4/Can.mp4"
-          ]
-        },
-        {
-          "id": "can-2",
-          "slug": "can",
-          "label": "can",
-          "gloss": "airtight sealed metal container for food or drink or paint etc.",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/can-2.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/tin.mp4"
           ]
         },
         {
@@ -8163,20 +7342,6 @@
           ]
         },
         {
-          "id": "blue-2",
-          "slug": "blue",
-          "label": "blue",
-          "gloss": "low in spirits",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/depressed.mp4",
-            "https://media.signbsl.com/videos/bsl/deafway/mp4/Depressed.mp4",
-            "https://media.signbsl.com/videos/bsl/gpnhs/mp4/depressed.mp4",
-            "https://media.signbsl.com/videos/bsl/deafsigns/mp4/ae46b0b0f56d0b47236664a4a858ea7e.mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996133149.mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996306254.mp4"
-          ]
-        },
-        {
           "id": "brown",
           "slug": "brown",
           "label": "brown",
@@ -8216,25 +7381,6 @@
           "videos": [
             "https://media.signbsl.com/videos/bsl/gpnhs/mp4/eco-friendly.mp4",
             "https://media.signbsl.com/videos/bsl/ssc/mp4/sustainable.mp4"
-          ]
-        },
-        {
-          "id": "green-3",
-          "slug": "green",
-          "label": "green",
-          "gloss": "an area of closely cropped grass surrounding the hole on a golf course",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/jtvkexaaiuk.mp4",
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/HbAu2hqnOek.mp4"
-          ]
-        },
-        {
-          "id": "green-4",
-          "slug": "green",
-          "label": "green",
-          "gloss": "naive and easily deceived or tricked",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/gullible.mp4"
           ]
         },
         {
@@ -8340,22 +7486,6 @@
           ]
         },
         {
-          "id": "brown",
-          "slug": "brown",
-          "label": "brown",
-          "gloss": "of a color similar to that of wood or earth",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/brown.mp4",
-            "https://media.signbsl.com/videos/bsl/signmonkey/mp4/brown%202.mp4",
-            "https://media.signbsl.com/videos/bsl/corpusngt/mp4/vlc-record-2015-04-08-14h34m21s-BSL_CN_lex_b.mpg-.mp4",
-            "https://media.signbsl.com/videos/bsl/gpnhs/mp4/brown.mp4",
-            "https://media.signbsl.com/videos/bsl/hairandbeauty/mp4/Brown.mp4",
-            "https://media.signbsl.com/videos/bsl/uploads/mp4/a846634c8ae9d191272de6a55f45315a.mp4",
-            "https://media.signbsl.com/videos/bsl/uploads/mp4/1f3ce5736d163ee75cdc31a6aaf116af.mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996142662.mp4"
-          ]
-        },
-        {
           "id": "gay-1",
           "slug": "gay",
           "label": "gay",
@@ -8407,16 +7537,6 @@
             "https://media.signbsl.com/videos/bsl/youtube/mp4/9bHDFnmSYmk.mp4",
             "https://media.signbsl.com/videos/bsl/youtube/mp4/IatQHfP2m98.mp4",
             "https://media.signbsl.com/videos/bsl/youtube/mp4/xzFGxIHlMjs.mp4"
-          ]
-        },
-        {
-          "id": "queer-2",
-          "slug": "queer",
-          "label": "queer",
-          "gloss": "beyond or deviating from the usual or expected",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/odd.mp4",
-            "https://media.signbsl.com/videos/bsl/gpnhs/mp4/odd.mp4"
           ]
         },
         {
@@ -8492,25 +7612,6 @@
           ]
         },
         {
-          "id": "boots-2",
-          "slug": "boots",
-          "label": "boots",
-          "gloss": "cause to load (an operating system) and start the initial processes",
-          "videos": [
-            "https://media.signbsl.com/videos/ict/mp4/218_reboot.mp4",
-            "https://media.signbsl.com/videos/ict/mp4/1500_boot.mp4"
-          ]
-        },
-        {
-          "id": "boots-3",
-          "slug": "boots",
-          "label": "boots",
-          "gloss": "British term for the luggage compartment in a car",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/hWLcqr91WYU.mp4"
-          ]
-        },
-        {
           "id": "dress-1",
           "slug": "dress",
           "label": "dress",
@@ -8531,16 +7632,6 @@
             "https://media.signbsl.com/videos/bsl/signstation/dress.mp4",
             "https://media.signbsl.com/videos/bsl/deafway/mp4/Dress.mp4",
             "https://media.signbsl.com/videos/bsl/nf/mp4/Dress%20(in%20BSL)-HD.mp4"
-          ]
-        },
-        {
-          "id": "dress-3",
-          "slug": "dress",
-          "label": "dress",
-          "gloss": "put on clothes",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/ExeterDeafAcademyVoiceOff/mp4/niln04XNjog.mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996136048.mp4"
           ]
         },
         {
@@ -8691,34 +7782,6 @@
           ]
         },
         {
-          "id": "tie-2",
-          "slug": "tie",
-          "label": "tie",
-          "gloss": "the finish of a contest in which the score is tied and the winner is undecided",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/draw.mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996142106.mp4"
-          ]
-        },
-        {
-          "id": "tie-3",
-          "slug": "tie",
-          "label": "tie",
-          "gloss": "connect, fasten, or put together two or more pieces",
-          "videos": [
-            "https://media.signbsl.com/videos/ict/mp4/138_connect.mp4"
-          ]
-        },
-        {
-          "id": "tie-4",
-          "slug": "tie",
-          "label": "tie",
-          "gloss": "form a knot or bow in",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/tie.mp4"
-          ]
-        },
-        {
           "id": "trousers",
           "slug": "trousers",
           "label": "trousers",
@@ -8738,17 +7801,6 @@
           "gloss": "a man's sleeveless garment worn underneath a coat",
           "videos": [
             "https://media.signbsl.com/videos/bsl/nf/mp4/Waistcoat.mp4"
-          ]
-        },
-        {
-          "id": "watch-1",
-          "slug": "watch",
-          "label": "watch",
-          "gloss": "look attentively",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/0Nj36KqiUEU.mp4",
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/vaXO2pv_6eo.mp4",
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/QkEx4Nju_0A.mp4"
           ]
         },
         {
@@ -8827,23 +7879,6 @@
             "https://media.signbsl.com/videos/bsl/gpnhs/mp4/autumn3.mp4",
             "https://media.signbsl.com/videos/bsl/nf/mp4/Autumn%20(in%20BSL)-HD.mp4",
             "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996138985.mp4"
-          ]
-        },
-        {
-          "id": "date-1",
-          "slug": "date",
-          "label": "date",
-          "gloss": "a meeting arranged in advance",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/appointment.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/appointment-2.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/101-06-526.mp4",
-            "https://media.signbsl.com/videos/bsl/gpnhs/mp4/appointment.mp4",
-            "https://media.signbsl.com/videos/bsl/nf/mp4/Appointment.mp4",
-            "https://media.signbsl.com/videos/bsl/nf/mp4/Appointment%20(old%20style).mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996141643.mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996139874.mp4",
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/bOK4IqojPOs.mp4"
           ]
         },
         {
@@ -8993,24 +8028,6 @@
             "https://media.signbsl.com/videos/bsl/winkball/mp4/9a2b459c-cda3-4faa-8ac3-bf8c0f46c711.mp4",
             "https://media.signbsl.com/videos/bsl/signmonkey/mp4/march.mp4",
             "https://media.signbsl.com/videos/bsl/deafsigns/mp4/afc25c6a991be56b83146efcaf8eebef.mp4"
-          ]
-        },
-        {
-          "id": "march-2",
-          "slug": "march",
-          "label": "march",
-          "gloss": "the act of marching; walking with regular steps (especially in a procession of some kind)",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/deafway/mp4/March.mp4"
-          ]
-        },
-        {
-          "id": "march-3",
-          "slug": "march",
-          "label": "march",
-          "gloss": "lie adjacent to another or share a boundary",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/edge.mp4"
           ]
         },
         {
@@ -9186,30 +8203,6 @@
           ]
         },
         {
-          "id": "spring-2",
-          "slug": "spring",
-          "label": "spring",
-          "gloss": "move forward by leaps and bounds",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/jump.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/101-06-671.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/101-06-672.mp4",
-            "https://media.signbsl.com/videos/bsl/gpnhs/mp4/jump.mp4",
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/rzH42ty5BsE.mp4",
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/Y58d2eRwMTM.mp4"
-          ]
-        },
-        {
-          "id": "spring-3",
-          "slug": "spring",
-          "label": "spring",
-          "gloss": "a metal elastic device that returns to its shape or position when pushed or pulled or pressed",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/eng_spring_8743.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/eng_spring_8744.mp4"
-          ]
-        },
-        {
           "id": "summer",
           "slug": "summer",
           "label": "summer",
@@ -9373,15 +8366,6 @@
           ]
         },
         {
-          "id": "box-1",
-          "slug": "box",
-          "label": "box",
-          "gloss": "a (usually rectangular) container; may have a lid",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/box.mp4"
-          ]
-        },
-        {
           "id": "box-2",
           "slug": "box",
           "label": "box",
@@ -9442,17 +8426,6 @@
           ]
         },
         {
-          "id": "field-1",
-          "slug": "field",
-          "label": "field",
-          "gloss": "a particular environment or walk of life",
-          "videos": [
-            "https://media.signbsl.com/videos/ict/mp4/653_domain.mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996223173.mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996143681.mp4"
-          ]
-        },
-        {
           "id": "field-2",
           "slug": "field",
           "label": "field",
@@ -9460,33 +8433,6 @@
           "videos": [
             "https://media.signbsl.com/videos/bsl/youtube/mp4/yXST65UxFV8.mp4",
             "https://media.signbsl.com/videos/bsl/youtube/mp4/2-FAiE8Lqak.mp4"
-          ]
-        },
-        {
-          "id": "field-3",
-          "slug": "field",
-          "label": "field",
-          "gloss": "a piece of land cleared of trees and usually enclosed",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/field.mp4"
-          ]
-        },
-        {
-          "id": "field-4",
-          "slug": "field",
-          "label": "field",
-          "gloss": "a branch of knowledge",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/3021_Discipline.mp4"
-          ]
-        },
-        {
-          "id": "field-5",
-          "slug": "field",
-          "label": "field",
-          "gloss": "(computer science) a set of one or more adjacent characters comprising a unit of information",
-          "videos": [
-            "https://media.signbsl.com/videos/ict/mp4/1314_field.mp4"
           ]
         },
         {
@@ -9551,22 +8497,6 @@
           "gloss": "a game played on an ice rink by two opposing teams of 6 skaters each who try to knock a flat round puck into the opponents' goal with hockey sticks",
           "videos": [
             "https://media.signbsl.com/videos/bsl/signstation/ice%20hockey.mp4"
-          ]
-        },
-        {
-          "id": "judge-1",
-          "slug": "judge",
-          "label": "judge",
-          "gloss": "judge tentatively or form an estimate of (quantities or time)",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/guess.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/estimate.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/3068_estimate.mp4",
-            "https://media.signbsl.com/videos/ssc/estimate_cit.mp4",
-            "https://media.signbsl.com/videos/bsl/jessicaboland/mp4/Approximate.mp4",
-            "https://media.signbsl.com/videos/bsl/jessicaboland/mp4/Estimate.mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996223879.mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996244050.mp4"
           ]
         },
         {
@@ -9650,29 +8580,6 @@
           ]
         },
         {
-          "id": "rugby-2",
-          "slug": "rugby",
-          "label": "rugby",
-          "gloss": "a market town in eastern Warwickshire, England, close to the River Avon",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/uploads/mp4/ea858128e7c7124c4d084aeddb3579bc.mp4"
-          ]
-        },
-        {
-          "id": "rules-1",
-          "slug": "rules",
-          "label": "rules",
-          "gloss": "measuring stick consisting of a strip of wood or metal or plastic with a straight edge that is used for drawing straight lines and measuring lengths",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/rule.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/ruler.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/rules.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/art_ruler_4172.mp4",
-            "https://media.signbsl.com/videos/ict/mp4/68_ruler.mp4",
-            "https://media.signbsl.com/videos/bsl/ExeterDeafAcademyVoiceOff/mp4/-m3JN5pwJvo.mp4"
-          ]
-        },
-        {
           "id": "rules-2",
           "slug": "rules",
           "label": "rules",
@@ -9703,44 +8610,6 @@
             "https://media.signbsl.com/videos/bsl/signstation/run.mp4",
             "https://media.signbsl.com/videos/bsl/youtube/mp4/HZUwOGTHUHg.mp4",
             "https://media.signbsl.com/videos/bsl/nf/mp4/Running.mp4"
-          ]
-        },
-        {
-          "id": "run-2",
-          "slug": "run",
-          "label": "run",
-          "gloss": "the act of testing something",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/trial.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/test.mp4"
-          ]
-        },
-        {
-          "id": "run-3",
-          "slug": "run",
-          "label": "run",
-          "gloss": "carry out a process or program, as on a computer or a machine",
-          "videos": [
-            "https://media.signbsl.com/videos/ict/mp4/1142_execute.mp4",
-            "https://media.signbsl.com/videos/ict/mp4/1145_run.mp4"
-          ]
-        },
-        {
-          "id": "run-4",
-          "slug": "run",
-          "label": "run",
-          "gloss": "direct or control; projects, businesses, etc.",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/operate.mp4"
-          ]
-        },
-        {
-          "id": "run-5",
-          "slug": "run",
-          "label": "run",
-          "gloss": "reduce or cause to be reduced from a solid to a liquid state, usually by heating",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/sci_melt_6483.mp4"
           ]
         },
         {
@@ -9858,31 +8727,12 @@
           ]
         },
         {
-          "id": "torch-1",
-          "slug": "torch",
-          "label": "torch",
-          "gloss": "a small portable battery-powered electric lamp",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/flash-light.mp4",
-            "https://media.signbsl.com/videos/bsl/bslfirst/mp4/996144426.mp4"
-          ]
-        },
-        {
           "id": "torch-2",
           "slug": "torch",
           "label": "torch",
           "gloss": "a light carried in the hand; consists of some flammable substance",
           "videos": [
             "https://media.signbsl.com/videos/bsl/gpnhs/mp4/torch.mp4"
-          ]
-        },
-        {
-          "id": "torch-3",
-          "slug": "torch",
-          "label": "torch",
-          "gloss": "a burner that mixes air and gas to produce a very hot flame",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/blowlamp.mp4"
           ]
         }
       ]
@@ -9940,27 +8790,6 @@
           ]
         },
         {
-          "id": "class-2",
-          "slug": "class",
-          "label": "class",
-          "gloss": "arrange or order by classes or categories",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/sort-out.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/101-06-610.mp4",
-            "https://media.signbsl.com/videos/bsl/ssc/mp4/classify.mp4"
-          ]
-        },
-        {
-          "id": "class-3",
-          "slug": "class",
-          "label": "class",
-          "gloss": "a collection of things sharing a common attribute",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/category.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/sci_family_6127.mp4"
-          ]
-        },
-        {
           "id": "class-4",
           "slug": "class",
           "label": "class",
@@ -9996,15 +8825,6 @@
           "gloss": "an analytic or interpretive literary composition",
           "videos": [
             "https://media.signbsl.com/videos/wolver/mp4/HE_essay_8065.mp4"
-          ]
-        },
-        {
-          "id": "essay-2",
-          "slug": "essay",
-          "label": "essay",
-          "gloss": "put to the test, as for its quality, or give experimental use to",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/prove.mp4"
           ]
         },
         {
@@ -10302,16 +9122,6 @@
           ]
         },
         {
-          "id": "over-2",
-          "slug": "over",
-          "label": "over",
-          "gloss": "(cricket) the period during which a given number of balls (6 in England but 8 in Australia) are bowled at the batsman by one player from the other team from the same end of the pitch",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/DInctC05G5o.mp4",
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/tnGFyFE1Z1Y.mp4"
-          ]
-        },
-        {
           "id": "through-1",
           "slug": "through",
           "label": "through",
@@ -10370,16 +9180,6 @@
           "videos": [
             "https://media.signbsl.com/videos/bsl/signstation/action.mp4",
             "https://media.signbsl.com/videos/bsl/deafway/mp4/action.mp4"
-          ]
-        },
-        {
-          "id": "action-2",
-          "slug": "action",
-          "label": "action",
-          "gloss": "institute legal proceedings against; file a suit against",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/sue.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/eng_sue_8980.mp4"
           ]
         },
         {
@@ -10577,15 +9377,6 @@
           ]
         },
         {
-          "id": "language-2",
-          "slug": "language",
-          "label": "language",
-          "gloss": "the text of a popular song or musical-comedy number",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/youtube/mp4/gSLad71d4go.mp4"
-          ]
-        },
-        {
           "id": "life",
           "slug": "life",
           "label": "life",
@@ -10618,16 +9409,6 @@
           ]
         },
         {
-          "id": "name-2",
-          "slug": "name",
-          "label": "name",
-          "gloss": "create and charge with a task or function",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signstation/appoint.mp4",
-            "https://media.signbsl.com/videos/bsl/signstation/nominate.mp4"
-          ]
-        },
-        {
           "id": "name-3",
           "slug": "name",
           "label": "name",
@@ -10643,15 +9424,6 @@
           "gloss": "a well-known or notable person",
           "videos": [
             "https://media.signbsl.com/videos/bsl/youtube/mp4/d6t6yci_1yc.mp4"
-          ]
-        },
-        {
-          "id": "name-5",
-          "slug": "name",
-          "label": "name",
-          "gloss": "make reference to",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/signon/mp4/dpw49.mp4"
           ]
         },
         {
@@ -10749,15 +9521,6 @@
           ]
         },
         {
-          "id": "sign-5",
-          "slug": "sign",
-          "label": "sign",
-          "gloss": "make the sign of the cross over someone in order to call on God for protection; consecrate",
-          "videos": [
-            "https://media.signbsl.com/videos/cs/mp4/Peter_Bless1.mp4"
-          ]
-        },
-        {
           "id": "something",
           "slug": "something",
           "label": "something",
@@ -10779,16 +9542,6 @@
             "https://media.signbsl.com/videos/bsl/youtube/mp4/oerRmPm5pVs.mp4",
             "https://media.signbsl.com/videos/bsl/nf/mp4/story.mp4",
             "https://media.signbsl.com/videos/bsl/nf/mp4/Story%20(in%20BSL)-HD.mp4"
-          ]
-        },
-        {
-          "id": "story-2",
-          "slug": "story",
-          "label": "story",
-          "gloss": "structure consisting of a room or set of rooms comprising a single level of a multilevel building",
-          "videos": [
-            "https://media.signbsl.com/videos/wolver/mp4/eng_level_8839.mp4",
-            "https://media.signbsl.com/videos/wolver/mp4/eng_storey_8898.mp4"
           ]
         },
         {
@@ -10839,29 +9592,6 @@
           "videos": [
             "https://media.signbsl.com/videos/bsl/signstation/word.mp4",
             "https://media.signbsl.com/videos/bsl/gpnhs/mp4/word.mp4"
-          ]
-        },
-        {
-          "id": "word-3",
-          "slug": "word",
-          "label": "word",
-          "gloss": "a word is a string of bits stored in computer memory",
-          "videos": [
-            "https://media.signbsl.com/videos/ict/mp4/308_word.mp4"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Name signs",
-      "words": [
-        {
-          "id": "winston-churchill",
-          "slug": "winston-churchill",
-          "label": "Winston Churchill",
-          "gloss": "British statesman and leader during World War II; received Nobel Prize for literature in 1953 (1874-1965)",
-          "videos": [
-            "https://media.signbsl.com/videos/bsl/thefamilyvocab/mp4/Winston-Churchill.mp4"
           ]
         }
       ]
